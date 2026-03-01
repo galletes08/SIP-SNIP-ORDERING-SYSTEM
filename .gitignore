@@ -1,0 +1,29 @@
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+# Local app config (contains DB/API credentials)
+config/constants.php
+
+# Payment/API local secret overrides
+users/paymongo-payment/*.local.php
+users/paymongo-payment/*.secret.php
+
+# Runtime logs
+*.log
+payments.log
+users/paymongo-payment/payments.log
+
+# User-uploaded/generated files
+uploads/
+
+# Dependencies (install with composer)
+vendor/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
