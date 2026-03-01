@@ -1,0 +1,375 @@
+@media (max-width: 1500px) {
+    html {
+        font-size: 88%;
+    }
+
+
+      /* HOME EXPLORE*/
+    .container {
+        padding: 0.3em;
+    }
+
+    .nav-links {
+        margin-left: 30em;
+    }
+
+    .container-explore h2 {
+        margin-bottom: 2.4em;
+    }
+
+    .carousel-container {
+        width: 83%;
+        height: 400px;
+    }
+
+    .card {
+        width: 350px;
+        height: 450px;
+    }
+
+    .card.left-1 {
+        transform: translateX(-270px) scale(0.9) translateZ(-100px);
+
+    }
+
+    .card.right-1 {
+        transform: translateX(270px) scale(0.9) translateZ(-100px);
+    }
+
+    .card.left-2 {
+        transform: translateX(-520px) scale(0.8) translateZ(-300px);
+
+    }
+
+    .card.right-2 {
+        transform: translateX(520px) scale(0.8) translateZ(-300px);
+    }
+
+    .dots {
+        margin-top: 6em;
+    }
+
+
+
+
+}
+
+@media (max-width: 1280px) {
+
+
+      /* HOME EXPLORE*/
+    .carousel-container {
+        width: 88%;
+        height: 400px;
+
+    }
+
+    .card {
+        width: 290px;
+        height: 390px;
+    }
+
+    .container-explore h2 {
+        margin-bottom: 1.5em;
+    }
+
+
+
+    .card.left-1 {
+        transform: translateX(-240px) scale(0.9) translateZ(-100px);
+
+    }
+
+    .card.right-1 {
+        transform: translateX(240px) scale(0.9) translateZ(-100px);
+    }
+
+    .card.left-2 {
+        transform: translateX(-480px) scale(0.8) translateZ(-300px);
+
+    }
+
+    .card.right-2 {
+        transform: translateX(480px) scale(0.8) translateZ(-300px);
+    }
+
+    .dots {
+        margin-top: 6em;
+    }
+
+
+    /*DEALS*/
+
+    .box-deals {
+        width: 45%;
+        margin: 1%;
+    }
+
+    /*DRINKS*/
+
+
+
+}
+
+@media (max-width: 1025px) {
+    html {
+        font-size: 80%;
+    }
+
+    .container {
+        padding: 0.3em;
+    }
+
+
+
+      /* HOME EXPLORE*/
+    .carousel-container {
+        width: 94%;
+        height: 400px;
+
+    }
+
+    .card {
+        width: 230px;
+        height: 330px;
+    }
+
+    .container-explore h2 {
+        margin-bottom: 1em;
+    }
+
+    .container-explore h3 {
+        font-size: 1.5rem;
+        margin-top: 1em;
+    }
+
+
+    .card.left-1 {
+        transform: translateX(-200px) scale(0.9) translateZ(-100px);
+
+    }
+
+    .card.right-1 {
+        transform: translateX(200px) scale(0.9) translateZ(-100px);
+    }
+
+    .card.left-2 {
+        transform: translateX(-400px) scale(0.8) translateZ(-300px);
+
+    }
+
+    .card.right-2 {
+        transform: translateX(400px) scale(0.8) translateZ(-300px);
+    }
+
+    .dots {
+        margin-top: 2em;
+    }
+
+    .dot {
+        width: 1em;
+        height: 1em;
+    }
+
+
+    /*ABOUT US*/
+    .wrapper-about p{
+    font-size: 1.3em;
+     line-height: 1.6em;
+    }
+
+ 
+
+
+}
+
+@media (max-width: 845px) {
+    html {
+        font-size: 65%;
+    }
+
+
+     /* HOME EXPLORE*/
+
+    .carousel-container {
+        width: 74%;
+        height: 400px;
+
+    }
+
+    .card {
+        width: 170px;
+        height: 230px;
+    }
+
+    .container-explore h2 {
+        margin-bottom: -1em;
+    }
+
+    .container-explore h3 {
+        font-size: 1.5rem;
+        margin-top: 2em;
+    }
+
+
+    .card.left-1 {
+        transform: translateX(-120px) scale(0.9) translateZ(-100px);
+
+    }
+
+    .card.right-1 {
+        transform: translateX(120px) scale(0.9) translateZ(-100px);
+    }
+
+    .card.left-2 {
+        transform: translateX(-250px) scale(0.8) translateZ(-300px);
+
+    }
+
+    .card.right-2 {
+        transform: translateX(250px) scale(0.8) translateZ(-300px);
+    }
+
+    .dots {
+        margin-top: -3.5em;
+    }
+
+    .dot {
+        width: 1em;
+        height: 1em;
+    }
+
+     /* DEALS*/
+
+    .box-deals {
+        width: 45%;
+        margin: 1.5%;
+    }
+
+    /*ABOUT US*/
+    .wrapper-about p{
+    font-size: 1.1em;
+     line-height: 1.4em;
+    }
+
+}
+
+@media (max-width: 575px) {
+    html {
+        font-size: 70%;
+    }
+
+
+    .container-search input[type="search"] {
+        width: 40%;
+        padding: 0.7em;
+    }
+
+    .btn {
+        padding: 0.8em;
+    }
+
+    .carousel-container {
+        width: 100%;
+        height: 400px;
+
+    }
+
+    .card {
+        width: 130px;
+        height: 170px;
+    }
+
+    .container-explore h2 {
+        margin-bottom: -3em;
+    }
+
+    .container-explore h3 {
+        font-size: 1.5rem;
+        margin-top: 2em;
+    }
+
+
+    .card.left-1 {
+        transform: translateX(-100px) scale(0.9) translateZ(-100px);
+
+    }
+
+    .card.right-1 {
+        transform: translateX(100px) scale(0.9) translateZ(-100px);
+    }
+
+    .card.left-2 {
+        transform: translateX(-230px) scale(0.8) translateZ(-300px);
+
+    }
+
+    .card.right-2 {
+        transform: translateX(230px) scale(0.8) translateZ(-300px);
+    }
+
+    .nav-arrow {
+        width: 1.9em;
+        height: 1.9em;
+        font-size: 1.9em;
+        opacity: 0.9;
+    }
+
+    .dots {
+        margin-top: -7em;
+        padding-bottom: 2em;
+    }
+
+    .dot {
+        width: 1em;
+        height: 1em;
+    }
+
+    /* DEALS*/
+    .drink-menu-box {
+        width: 90%;
+        height: 11em;
+        margin: 1.7%;
+
+
+    }
+
+      .box-deals {
+        width: 90%;
+        margin: 2%;
+        float: center;
+    }
+
+    .box-deals h4{
+    font-size: 1.2em;
+}
+
+    /*ABOUT US*/
+    .wrapper-about p{
+    font-size: 1.1em;
+     line-height: 1.5em;
+    }
+
+
+    .wrapper-images {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.3em;
+
+   
+}
+
+
+
+/* FOOTER */
+    .divider {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        overflow: hidden;
+    }
+
+    .working-hours {
+        text-align: center;
+    }
+}
